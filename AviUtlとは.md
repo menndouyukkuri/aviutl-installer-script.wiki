@@ -19,4 +19,7 @@ AviUtlと拡張編集Pluginのバグ修正と高速化を行うプラグイン
 * [x264guiEx](https://github.com/rigaya/x264guiEx/releases/latest)、あるいは類似した機能を持つ出力プラグイン:\
 現代の主流であるH.264/AVC + AACのMP4で動画を出力するプラグイン
 
-の5つがあります。
+の5つがあります。\
+さらに、初期設定においても変更すべきでない設定から、逆に変更しなければならない設定まで様々です。
+
+新しく正しい情報が反映された[導入解説動画](https://youtu.be/eFrIM0jP0qA)や[導入解説記事](https://scrapbox.io/aviutl/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)を見ながら導入する方法もありますが、[AviUtl Installer Scriptであればダブルクリックで導入作業を完了させることができます](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/AviUtl-Installer-Script%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)。
