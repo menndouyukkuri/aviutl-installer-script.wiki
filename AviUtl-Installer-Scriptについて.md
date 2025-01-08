@@ -22,3 +22,9 @@ aviutl-installer_X.X.X.zip をダウンロードし、展開してください�
 出てきた [実行] をクリックすればスクリプトを実行することができます。
 
 ![ss002 - NoTitle](https://github.com/user-attachments/assets/129cd65b-8c40-4b34-bfd3-4e96ca36e39a)
+
+動作中の様子：
+![ss001 - C：￥WINDOWS￥system32￥cmd exe](https://github.com/user-attachments/assets/0028f0cf-a45a-4ee3-864c-697360e5145c)
+
+YouTubeの紹介動画：
+[![紹介動画](https://github.com/user-attachments/assets/c0dbb594-0c99-4ac0-96e1-fc51f924ba78)](https://youtu.be/fJYp_nV-yrg)
