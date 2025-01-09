@@ -73,3 +73,6 @@ APMほどではないものの、有名なプラグイン・スクリプトの�
 * そもそも**現状** (2025年1月現在) **AAIは使用できない**ため、AviUtl Installer Script とAAIのどちらかという選択肢であれば、**AviUtl Installer Script を使用するしかない**。
 * ~~AviUtl Installer Script はAAIと比較して**パッケージ数以外では大きく優れているため、AviUtl Installer Script を使用する方が良い**だろう。~~
 * AviUtlに関する知識をある程度持っており、より多くのパッケージを楽にインストールしたいという中級者以上のユーザーであっても、~~リポジトリが古すぎる上にパッケージ数もそこまで多くないので、~~ APMを利用する方が良いだろう。
+
+## 結論
+AviUtlを導入する用途であれば AviUtl Installer Script を使用するのが最適だろう。
