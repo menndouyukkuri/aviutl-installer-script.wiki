@@ -26,8 +26,9 @@ AviUtl Package Manager は180以上のプラグインまたはスクリプトに
 AviUtl Package Manager はniconicoの親作品登録用のIDを取得する機能がある。AviUtl Installer Script にはこの機能はない (多くの希望があれば実装するかもしれませんが、予定はありません) 。
 
 ### どちらを使うべき？ (ここまでの結論)
-* AviUtl Installer Script はAPMと比較して**初心者により向いているため、AviUtlに関する知識が少ない内は AviUtl Installer Script を使用する方が良い**だろう。
-* AviUtlに関する知識をある程度持っており、より多くのパッケージを楽にインストールしたいという中級者以上のユーザーは、おすすめを使用しない前提でAPMの機能の一部を利用すると快適かもしれない。
+**AviUtlを導入する用途であれば AviUtl Installer Script を使用する方が良い**だろう。
+* AviUtl Installer Script はAPMと比較して初心者により向いているため、AviUtlに関する知識が少ない内は AviUtl Installer Script を使用する方が良いと考えられる。
+* AviUtlに関する知識をある程度持っている中級者以上のユーザーが、より多くのパッケージを楽にインストールしたいと思った場合にその欠点を理解しながら使うのであれば、おすすめなどを使用しない前提でAPMの機能の一部を利用すると快適かもしれない。
 
 ## AviUtl Extra Pack
 Aviutl Installer Script と [AviUtl Extra Pack](https://www.videohelp.com/software/AviUtl) を比較します。
@@ -51,8 +52,9 @@ AviUtl Extra Pack は50以上のプラグインまたはスクリプトに対応
 AviUtl Installer Script は日本語にしか対応しておらず、インストール後の環境も日本語にしか対応していない。AviUtl Extra Pack は英語にも対応しており、英語対応の環境を構築することができる。
 
 ### どちらを使うべき？ (ここまでの結論)
-* **AviUtl Extra Pack の古さやライセンスの不明瞭さ、不要な複雑さを考慮すれば、AviUtl Installer Script を使用する方が良い**だろう。
-* AviUtlに関する知識をある程度持っており、より多くのパッケージを楽にインストールしたいという中級者以上のユーザーであっても、AviUtl Extra Pack の古さやライセンスの不明瞭さを考慮すれば、APMを利用する方が良いだろう。
+**AviUtlを導入する用途であれば AviUtl Installer Script を使用する方が良い**だろう。
+* AviUtl Extra Pack の古さやライセンスの不明瞭さ、不要な複雑さを考慮すれば、AviUtl Installer Script を使用する方が良いと考えられる。
+* AviUtlに関する知識をある程度持っており、より多くのパッケージを楽にインストールしたいという中級者以上のユーザーであっても、AviUtl Extra Pack の古さやライセンスの不明瞭さを考慮すれば、APMを利用する方が良い。
 
 ## AviUtlAutoInstaller
 Aviutl Installer Script と [AviUtlAutoInstaller](https://minfia.github.io/AviUtlAutoInstaller/) (AAI) を比較します。
@@ -75,9 +77,11 @@ APMほどではないものの、有名なプラグイン・スクリプトの�
 ユーザーによって追加できるユーザーリポジトリ機能があり、niconicoの親作品登録用のIDを含め、自分の追加したいものを追加 ~~してインストール、更新管理~~ することができる。
 
 ### どちらを使うべき？ (ここまでの結論)
-* そもそも**現状** (2025年1月現在) **AAIは使用できない**ため、AviUtl Installer Script とAAIのどちらかという選択肢であれば、**AviUtl Installer Script を使用するしかない**。
-* ~~AviUtl Installer Script はAAIと比較して**パッケージ数以外では大きく優れているため、AviUtl Installer Script を使用する方が良い**だろう。~~
-* AviUtlに関する知識をある程度持っており、より多くのパッケージを楽にインストールしたいという中級者以上のユーザーであっても、~~リポジトリが古すぎる上にパッケージ数もそこまで多くないので、~~ APMを利用する方が良いだろう。
+そもそも**現状** (2025年1月現在) **AAIは使用できない**ため、AviUtl Installer Script とAAIのどちらかという選択肢であれば、**AviUtl Installer Script を使用するしかない**。
+* ~~AviUtl Installer Script はAAIと比較してパッケージ数以外では大きく優れているため、AviUtl Installer Script を使用する方が良いと考えられる。~~
+* AviUtlに関する知識をある程度持っており、より多くのパッケージを楽にインストールしたいという中級者以上のユーザーであっても、~~リポジトリが古すぎる上にパッケージ数もそこまで多くないので、~~ APMを利用する ~~方が良い~~ しかない。
 
 ## 結論
-**AviUtlを導入する用途であれば AviUtl Installer Script を使用するのが最適**だろう。
+**AviUtlを導入する用途であれば AviUtl Installer Script を使用する方が良い**だろう。
+* AviUtl Installer Script はAPMと比較して初心者により向いているため、AviUtlに関する知識が少ない内は AviUtl Installer Script を使用する方が良いと考えられる。
+* AviUtlに関する知識をある程度持っている中級者以上のユーザーが、より多くのパッケージを楽にインストールしたいと思った場合にその欠点を理解しながら使うのであれば、おすすめなどを使用しない前提でAPMの機能の一部を利用すると快適かもしれない。
