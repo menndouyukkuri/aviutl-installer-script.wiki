@@ -29,3 +29,9 @@ aviutl-installer_X.X.X.zip をダウンロードし、展開してください�
 
 YouTubeの紹介動画：
 [![紹介動画](https://github.com/user-attachments/assets/c0dbb594-0c99-4ac0-96e1-fc51f924ba78)](https://youtu.be/fJYp_nV-yrg)
+
+### 不具合を見つけた・こんな機能が欲しい
+[Issues](https://github.com/menndouyukkuri/aviutl-installer-script/issues)に書き込んでください。
+
+ただし、**書き込んだからといって必ずすぐにどうにかなるわけではありません**し、**開発者も同じ人間であり礼儀を払う必要がある**ということを覚えておいてください。\
+あまりに攻撃的なIssueは内容を確認せずクローズする方針なので、解決したいという気持ちがあるなら丁寧に書いてください。
