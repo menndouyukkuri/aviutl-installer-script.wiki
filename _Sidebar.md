@@ -5,3 +5,4 @@
 
 ## en
 * [About AviUtl Installer Script](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/About-AviUtl-Installer-Script)
+* [What is AviUtl?](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/What-is-AviUtl%3F)
