@@ -1,5 +1,3 @@
-ja: [AviUtl Installer Scriptについて](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/AviUtl-Installer-Script%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-
 ## About AviUtl Installer Script
 This is a collection of scripts created with the purpose of simplifying the complex and difficult task for beginners of setting up several essential plugins for AviUtl and the AviUtl main body for video editing, so that it can be done by executing just one file.
 
