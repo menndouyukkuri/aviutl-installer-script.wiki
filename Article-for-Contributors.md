@@ -1,4 +1,4 @@
-...but it's just a memo, like a reminder.
+...but it's just like a memo, like a reminder.
 
 * When handling Japanese characters in Windows PowerShell (5.x) with the default Japanese setting, the character encoding needs to be set to Shift JIS.\
 Be careful as editing on GitHub will overwrite it with UTF-8. Also, please check your editor's settings.
