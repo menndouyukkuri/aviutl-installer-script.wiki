@@ -14,9 +14,9 @@ AviUtlはその歴史から、AviUtl本体以外にもいくつかのプラグ�
 
 必須とされるプラグインだけでも
 * 拡張編集Plugin version 0.92
-* [patch.aul（謎さうなフォーク版）](https://github.com/nazonoSAUNA/patch.aul/releases/latest):\
+* [patch.aul (謎さうなフォーク版)](https://github.com/nazonoSAUNA/patch.aul/releases/latest):\
 AviUtlと拡張編集Pluginのバグ修正と高速化を行うプラグイン
-* [L-SMASH Works（Mr-Ojii版）](https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest):\
+* [L-SMASH Works (Mr-Ojii版)](https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest):\
 非常に多くの形式に対応した入力プラグイン
 * [InputPipePlugin](https://github.com/amate/InputPipePlugin/releases/latest):\
 64bit環境でL-SMASH Worksのプロセスを分離してエラーを減らすプラグイン
