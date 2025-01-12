@@ -13,15 +13,17 @@ AviUtlではこういった編集はできない、といった書き込みも�
 AviUtlはその歴史から、AviUtl本体以外にもいくつかのプラグインが事実上必須と言える状態になっており、また現代の利用シーンに合わせて設定も変更する必要があるなど、導入作業が複雑な上にネット上には誤った/古い情報も多く、導入がとても大変になっています。
 
 必須とされるプラグインだけでも
-* 拡張編集Plugin version 0.92
+* 拡張編集Plugin version 0.92:\
+0.93rc1は致命的な不具合があるため0.92を使用する必要がある。
 * [patch.aul (謎さうなフォーク版)](https://github.com/nazonoSAUNA/patch.aul/releases/latest):\
-AviUtlと拡張編集Pluginのバグ修正と高速化を行うプラグイン
-* [L-SMASH Works (Mr-Ojii版)](https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest):\
-非常に多くの形式に対応した入力プラグイン
+AviUtlと拡張編集Pluginのバグ修正と高速化を行うプラグイン。詳細は[こちら](https://scrapbox.io/nazosauna/patch.aul)。
+* [L-SMASH Works (Mr-Ojii版)](https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest) (lwinput):\
+非常に多くの形式に対応した入力プラグイン。このプラグインの登場で大半の入力プラグインが不要になった。
 * [InputPipePlugin](https://github.com/amate/InputPipePlugin/releases/latest):\
-64bit環境でL-SMASH Worksのプロセスを分離してエラーを減らすプラグイン
+64bit環境でL-SMASH Worksのプロセスを分離してエラーを減らすプラグイン。\
+「AviUtlがエンコード時にメモリエラーで落ちる」現象の99%はこのプラグインで解決する。
 * [x264guiEx](https://github.com/rigaya/x264guiEx/releases/latest)、あるいは類似した機能を持つ出力プラグイン:\
-現代の主流であるH.264/AVC + AACのMP4で動画を出力するプラグイン
+現代の主流であるH.264/AVC + AACのMP4で動画を出力するプラグイン。
 
 の5つがあります。\
 さらに、初期設定においても変更すべきでない設定から、逆に変更しなければならない設定まで様々です。
