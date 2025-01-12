@@ -17,7 +17,7 @@ After that, simply double-click on aviutl-installer.cmd to start the installatio
 If a screen saying "Windows protected your PC" appears, you can click More info and then click [Run anyway] to execute the script.
 
 State of operation:
-![ss001 - C：￥WINDOWS￥system32￥cmd exe](https://github.com/user-attachments/assets/0028f0cf-a45a-4ee3-864c-697360e5145c)
+![ss001 - AviUtl Installer Script (Version 1 0 11_2025-01-12)](https://github.com/user-attachments/assets/a92f4681-1a93-4ed0-850b-8faba6b4bfbb)
 
 YouTube introduction video (Japanese language only):
 [![紹介動画](https://github.com/user-attachments/assets/c0dbb594-0c99-4ac0-96e1-fc51f924ba78)](https://youtu.be/fJYp_nV-yrg)
