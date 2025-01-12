@@ -1,4 +1,4 @@
-What is AviUtl in the first place?: [What is AviUtl?](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/What-is-AviUtl%3F)
+What is AviUtl in the first place?: [[What is AviUtl?]]
 
 ## About AviUtl Installer Script
 This is a collection of scripts created with the purpose of simplifying the complex and difficult task for beginners of install and setting up the AviUtl main body and several essential plugins for video editing using AviUtl, so that it can be done by executing just one file.
