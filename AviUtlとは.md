@@ -28,4 +28,4 @@ AviUtlと拡張編集Pluginのバグ修正と高速化を行うプラグイン
 
 新しく正しい情報が反映された[導入解説動画](https://youtu.be/eFrIM0jP0qA)や[導入解説記事](https://scrapbox.io/aviutl/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)を見ながら導入する方法もありますが、[AviUtl Installer Scriptであればダブルクリックで導入作業を完了させることができます](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/AviUtl-Installer-Script%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)。
 
-他のAviUtl環境構築系ソフトとの比較が見たい人へ→[他のAviUtl環境構築系ソフトとの比較](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/%E4%BB%96%E3%81%AEAviUtl%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E7%B3%BB%E3%82%BD%E3%83%95%E3%83%88%E3%81%A8%E3%81%AE%E6%AF%94%E8%BC%83)
+他のAviUtl環境構築系ソフトとの比較が見たい人へ→[[他のAviUtl環境構築系ソフトとの比較]]
