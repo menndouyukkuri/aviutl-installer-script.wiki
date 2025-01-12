@@ -1,7 +1,7 @@
 このページでは、Aviutl Installer Script と他のAviUtl環境構築系ソフトを比較しています。
 
-そもそもAviUtlって何？という人へ→[AviUtlとは](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/AviUtl%E3%81%A8%E3%81%AF)\
-Aviutl Installer Scriptを知らないという人へ→[AviUtl Installer Scriptについて](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/AviUtl-Installer-Script%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+そもそもAviUtlって何？という人へ→[[AviUtlとは]]\
+Aviutl Installer Scriptを知らないという人へ→[[AviUtl Installer Scriptについて]]
 
 ## AviUtl Package Manager
 Aviutl Installer Script と [AviUtl Package Manager](https://team-apm.github.io/apm/) (APM) を比較します。
