@@ -1,5 +1,7 @@
 [← AviUtl Installer Scriptについて](https://github.com/menndouyukkuri/aviutl-installer-script/wiki/AviUtl-Installer-Script%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) ([[About AviUtl Installer Script]])
 
+いつの間にか増えてきてしまったので一覧です。
+
 ## インストールされるもの
 AviUtl Installer Script [Version 1.0.11 (2025-01-12)](https://github.com/menndouyukkuri/aviutl-installer-script/releases/edit/v1.0.11) によってインストールされるものの一覧です。\
 バージョンや日付の記載がないものはインストール時の最新版がインストールされます。
