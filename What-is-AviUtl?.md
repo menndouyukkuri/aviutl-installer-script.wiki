@@ -14,11 +14,17 @@ Due to its history, AviUtl has become a state where several plugins other than t
 
 Just the essential plugins include:
 
-* 拡張編集Plugin version 0.92
-* [patch.aul (謎さうな fork version)](https://github.com/nazonoSAUNA/patch.aul/releases/latest): A plugin that fixes bugs and speeds up AviUtl and 拡張編集Plugin.
-* [L-SMASH Works (Mr-Ojii version)](https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest): An input plugin that supports a very large number of formats.
-* [InputPipePlugin](https://github.com/amate/InputPipePlugin/releases/latest): A plugin that reduces errors by isolating the L-SMASH Works process in a 64-bit environment.
-* [x264guiEx](https://github.com/rigaya/x264guiEx/releases/latest) or similar output plugins: A plugin for outputting videos in the modern mainstream format of H.264/AVC + AAC in MP4.
+* 拡張編集Plugin version 0.92:\
+Due to a critical bug in 0.93rc1, it is necessary to use 0.92.
+* [patch.aul (謎さうな fork version)](https://github.com/nazonoSAUNA/patch.aul/releases/latest):\
+A plugin that fixes bugs and speeds up AviUtl and 拡張編集Plugin. See [here (ja)](https://scrapbox.io/nazosauna/patch.aul) for details.
+* [L-SMASH Works (Mr-Ojii version)](https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest):\
+An input plugin that supports a very large number of formats. With the advent of this plugin, most other input plugins have become unnecessary.
+* [InputPipePlugin](https://github.com/amate/InputPipePlugin/releases/latest):\
+A plugin that reduces errors by isolating the L-SMASH Works process in a 64-bit environment.\
+99% of the cases where AviUtl crashes with a memory error during encoding can be resolved with this plugin.
+* [x264guiEx](https://github.com/rigaya/x264guiEx/releases/latest) or similar output plugins:\
+A plugin for outputting videos in the modern mainstream format of H.264/AVC + AAC in MP4.
 
 There are five in total.\
 Furthermore, there are various settings that should not be changed in the initial setup, as well as those that must be changed.
