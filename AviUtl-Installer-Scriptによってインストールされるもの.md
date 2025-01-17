@@ -3,7 +3,7 @@
 いつの間にか増えてきてしまったので一覧です。
 
 ## インストールされるもの
-AviUtl Installer Script [Version 1.1.0 (2025-01-17)](https://github.com/menndouyukkuri/aviutl-installer-script/releases/tag/v1.0.11) の aviutl-installer.cmd によってインストールされるものの一覧です。\
+AviUtl Installer Script [Version 1.1.0 (2025-01-17)](https://github.com/menndouyukkuri/aviutl-installer-script/releases/tag/v1.1.0) の aviutl-installer.cmd によってインストールされるものの一覧です。\
 バージョンや日付の記載がないものはインストール時の最新版がインストールされます。
 
 ### AviUtl本体
