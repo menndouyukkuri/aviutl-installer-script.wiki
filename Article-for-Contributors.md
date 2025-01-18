@@ -1,7 +1,7 @@
 ...but it's just like a memo, like a reminder.
 
-## License
-### Important
+## Important
+### License
 - **All changes contributed to the AviUtl Installer Script will be released under the [MIT License](https://github.com/menndouyukkuri/aviutl-installer-script/blob/main/LICENSE).\
 If you do not agree, do not create pull requests.**
 
