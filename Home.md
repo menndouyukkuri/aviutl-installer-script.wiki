@@ -1,5 +1,5 @@
 ## ja
-ユーザー向けの記事はこちらにあります。→ https://aviutl-installer.github.io/
+ユーザー向けの記事はこちらでご覧いただけます。→ https://aviutl-installer.github.io/
 * [[コントリビューター向けの記事]]
 
 ## en
